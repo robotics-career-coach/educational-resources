@@ -23,3 +23,7 @@ Resources for learning the de facto standard middleware for robotics software. R
 - **ROS2 Tutorials** — The Robotics Back-End (Edouard Renard)
   https://roboticsbackend.com/category/ros2/
   A large library of free, beginner-focused written tutorials on Python/C++ nodes, topics, services, and parameters, with companion free videos.
+
+- **Build a maintainable ROS 2 application** — [BotsTest](https://botstest.com/)
+  https://botstest.com/roadmaps/build/ros2-system-development/
+  A free project guide for connecting nodes, testing launch configuration, and preparing a reproducible handover. Difficulty: beginner through professional, with basic Python or C++ and command-line use expected.
